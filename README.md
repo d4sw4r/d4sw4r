@@ -1,19 +1,72 @@
-# 💫 About Me:
-👋 Hi, I’m Dennis<br>👀 I’m interested in technology<br>🌱 I’m currently try to get into eBPF and become a better golang dev<br>💞️ I’m looking to collaborate on go or python projects<br>📫 How to reach me: [Website](https://d4sw4r.github.io) or [X](https://twitter.com/d4sw4r).
+### Hi, I'm Dennis 👋
 
+**Site Reliability Engineer · Kubernetes · Self-hosted AI**
 
-# 💻 Tech Stack:
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=flat&logo=go&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat&logo=microsoftazure&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white) ![Symfony](https://img.shields.io/badge/symfony-%23000000.svg?style=flat&logo=symfony&logoColor=white) ![Code-Igniter](https://img.shields.io/badge/CodeIgniter-%23EF4223.svg?style=flat&logo=codeIgniter&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=flat&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=flat&logo=nginx&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white) ![Gimp](https://img.shields.io/badge/Gimp-657D8B?style=flat&logo=gimp&logoColor=FFFFFF) ![ARGOCD](https://img.shields.io/badge/argo-EF7B4D.svg?style=flat&logo=argo&logoColor=white&color=%23EF7B4D) ![ANSIBLE](https://img.shields.io/badge/ansible-%231A1918.svg?style=flat&logo=ansible&logoColor=white) ![AZUREDEVOPS](https://img.shields.io/badge/azuredevops-0078D7.svg?style=flat&logo=azuredevops&logoColor=white&color=%230078D7) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=flat&logo=elasticsearch) ![GRAFANA](https://img.shields.io/badge/grafana-F46800.svg?style=flat&logo=grafana&logoColor=white&color=%23F46800) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat&logo=kubernetes&logoColor=white) ![PROMETHEUS](https://img.shields.io/badge/prometheus-E6522C.svg?style=flat&logo=prometheus&logoColor=white&color=%23E6522C) ![Terraform](https://img.shields.io/badge/terraform-%235835CC.svg?style=flat&logo=terraform&logoColor=white) ![PODMAN](https://img.shields.io/badge/podman-892CA0.svg?style=flat&logo=podman&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=Arduino&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=d4sw4r&theme=vue&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=d4sw4r&theme=vue&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=d4sw4r&theme=vue&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I build and run Kubernetes platforms: bare metal with Talos, GitOps with Flux and Argo CD, networking with Cilium.
+I also experiment with self-hosted AI: an on-demand LLM inference cluster on Kubernetes and my own RAG system.
+I write about all of it on my blog: **[d4sw4r.github.io](https://d4sw4r.github.io)**
+
+- 🔭 Currently building: a blog series on [Talos Linux on Hetzner bare metal](https://d4sw4r.github.io/posts/talos-volsync-restic-backups/) and [MyRAG](https://github.com/d4sw4r/MyRAG)
+- 🌱 Learning: eBPF and writing better Go
+- 💼 Open to **SRE / Platform Engineering** roles
+- 📫 [Blog](https://d4sw4r.github.io) · [X](https://twitter.com/d4sw4r)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=d4sw4r&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-<!---
-d4sw4r/d4sw4r is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+### 🧪 Homelab & AI Lab
+
+| Layer | Stack |
+|---|---|
+| OS & cluster | Talos Linux on Hetzner bare metal |
+| GitOps | Flux · SOPS + age for secrets · Renovate for updates |
+| Networking & access | Cilium (eBPF, Gateway API, Hubble) · Tailscale |
+| Storage & backups | Longhorn · VolSync + restic |
+| Observability | Prometheus · Grafana · Alertmanager |
+| LLM inference | On-demand GPU cluster with LLMKube and llama.cpp, Qwen3-8B (GGUF) |
+| RAG | [MyRAG](https://github.com/d4sw4r/MyRAG): embeddings and reranker run locally |
+
+---
+
+### 📌 Featured Projects
+
+| Project | What it is |
+|---|---|
+| [talos-k8s](https://github.com/d4sw4r/talos-k8s) | Bare-metal Talos cluster, fully GitOps with Flux, SOPS and Renovate |
+| [ai-cluster](https://github.com/d4sw4r/ai-cluster) | On-demand LLM inference cluster: GitOps-managed models with LLMKube on llama.cpp |
+| [MyRAG](https://github.com/d4sw4r/MyRAG) | Personal RAG system: ingest a folder, then ask questions about it, with tests and CI |
+| [Blokhouse](https://github.com/d4sw4r/blokhouse) | Automation-first open-source CMDB with REST API, Ansible collection, Puppet module and Helm chart |
+| [cilium-helm-template](https://github.com/d4sw4r/cilium-helm-template) | Cilium bootstrap manifest for Talos (kube-proxy replacement) |
+| [kubernetes-cheatsheet](https://github.com/d4sw4r/kubernetes-cheatsheet) | Daily admin commands for Kubernetes |
+
+---
+
+### ✍️ Latest Blog Posts
+<!-- BLOG-POST-LIST:START -->
+- [Talos Linux on Hetzner Bare Metal with Cilium – Part 6: Backups You Actually Restore](https://d4sw4r.github.io/posts/talos-volsync-restic-backups/)
+- [Talos Linux on Hetzner Bare Metal with Cilium – Part 5: The Invisible Cluster](https://d4sw4r.github.io/posts/talos-tailscale-invisible-cluster/)
+- [Zero Passwords, Zero Open Ports: Tailscale as the Identity Provider for My Homelab](https://d4sw4r.github.io/posts/tailscale-identity-provider-homelab/)
+- [Talos Linux on Hetzner Bare Metal with Cilium – Part 4: Upgrades the GitOps Way](https://d4sw4r.github.io/posts/talos-upgrades-renovate-gitops/)
+- [Talos Linux on Hetzner Bare Metal with Cilium – Part 3: Secrets in Git with SOPS & age](https://d4sw4r.github.io/posts/talos-flux-sops-age-secrets/)
+<!-- BLOG-POST-LIST:END -->
+
+---
+
+### 🛠️ Tech Stack
+
+![Kubernetes](https://img.shields.io/badge/kubernetes-326ce5?style=flat&logo=kubernetes&logoColor=white)
+![Talos](https://img.shields.io/badge/talos-FF7300?style=flat&logo=talos&logoColor=white)
+![Flux](https://img.shields.io/badge/flux-5468FF?style=flat&logo=flux&logoColor=white)
+![Argo CD](https://img.shields.io/badge/argo%20cd-EF7B4D?style=flat&logo=argo&logoColor=white)
+![Cilium](https://img.shields.io/badge/cilium-F8C517?style=flat&logo=cilium&logoColor=black)
+![Helm](https://img.shields.io/badge/helm-0F1689?style=flat&logo=helm&logoColor=white)
+![Terraform](https://img.shields.io/badge/terraform-5835CC?style=flat&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/ansible-1A1918?style=flat&logo=ansible&logoColor=white)
+![Prometheus](https://img.shields.io/badge/prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/grafana-F46800?style=flat&logo=grafana&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-0db7ed?style=flat&logo=docker&logoColor=white)
+![Go](https://img.shields.io/badge/go-00ADD8?style=flat&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
+![TypeScript](https://img.shields.io/badge/typescript-3178C6?style=flat&logo=typescript&logoColor=white)
+![AWS](https://img.shields.io/badge/aws-FF9900?style=flat&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/azure-0078D7?style=flat&logo=microsoftazure&logoColor=white)
+![Linux](https://img.shields.io/badge/linux-FCC624?style=flat&logo=linux&logoColor=black)
