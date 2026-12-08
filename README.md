@@ -2,8 +2,6 @@
 
 **Site Reliability Engineer · Kubernetes · Self-hosted AI**
 
-![RHCSA](https://img.shields.io/badge/Red%20Hat-RHCSA-EE0000?style=flat&logo=redhat&logoColor=white)
-![RHCE](https://img.shields.io/badge/Red%20Hat-RHCE-EE0000?style=flat&logo=redhat&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-~20%20years-FCC624?style=flat&logo=linux&logoColor=black)
 
 Linux has been my home for about 20 years, from running classic services on bare metal to Kubernetes today.
@@ -13,7 +11,7 @@ I write about all of it on my blog: **[d4sw4r.github.io](https://d4sw4r.github.i
 
 - 🔭 Currently building: a blog series on [Talos Linux on Hetzner bare metal](https://d4sw4r.github.io/posts/talos-volsync-restic-backups/) and [MyRAG](https://github.com/d4sw4r/MyRAG)
 - 🌱 Learning: eBPF and writing better Go
-- 🐧 Linux foundation: Red Hat certified (RHCSA, RHCE); systemd, networking, DNS/DHCP, web and mail servers, LDAP, NFS/Samba, databases, SELinux, firewalls
+- 🐧 Linux foundation: earned RHCSA and RHCE along the way; systemd, networking, DNS/DHCP, web and mail servers, LDAP, NFS/Samba, databases, SELinux, firewalls
 - 💼 Open to **SRE / Platform Engineering** roles
 - 📫 [Blog](https://d4sw4r.github.io) · [X](https://twitter.com/d4sw4r)
 
