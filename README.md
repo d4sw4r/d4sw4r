@@ -9,10 +9,9 @@ I build and run Kubernetes platforms: bare metal with Talos, GitOps with Flux an
 I also experiment with self-hosted AI: an on-demand LLM inference cluster on Kubernetes and my own RAG system.
 I write about all of it on my blog: **[d4sw4r.github.io](https://d4sw4r.github.io)**
 
-- 🔭 Currently building: a blog series on [Talos Linux on Hetzner bare metal](https://d4sw4r.github.io/posts/talos-volsync-restic-backups/) and [MyRAG](https://github.com/d4sw4r/MyRAG)
+- 🔭 Currently building: a blog series about ai platforms
 - 🌱 Learning: eBPF and writing better Go
 - 🐧 Linux foundation: earned RHCSA and RHCE along the way; systemd, networking, DNS/DHCP, web and mail servers, LDAP, NFS/Samba, databases, SELinux, firewalls
-- 💼 Open to **SRE / Platform Engineering** roles
 - 📫 [Blog](https://d4sw4r.github.io) · [X](https://twitter.com/d4sw4r)
 
 ---
